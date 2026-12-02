@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-12-02",
   "mods": [
     {
       "title": "ReVanced Inventory",
@@ -295,8 +295,8 @@
       "desc_en": "The delve's rooms and chunks (2x2 rooms, like delve-maps): each room is numbered as you walk in, on a panel in the bottom-right corner and on the world map, with your position and facing. Based on Zakros UI - Compass and Zakros UI - Map and Minimap by Zakros (Aallyn), with his permission; replaces both.",
       "stats": false,
       "file": "mods/ReVanced Delve Chunks.tmod",
-      "sha1": "02BFE815BA37E48CA410EA97256917A5F7AFB6F6",
-      "size": 375170,
+      "sha1": "3B6946A8A10220586994D2CF31CF5A2A65EF0633",
+      "size": 375358,
       "files": [
         "ui/compass.swf",
         "ui/map.swf"
@@ -304,6 +304,33 @@
       "cfg": "cfgs/ReVanced Delve Chunks.cfg",
       "cfg_sha1": "D9D2FDAC11913137E015E3095751D79477D7BD8C",
       "preview": "previews/revanced_delve_chunks.png"
+    },
+    {
+      "title": "ReVanced Fishing",
+      "old": [
+        "Smart Fishing Pools",
+        "Renewed Item Per Hour Tracker"
+      ],
+      "public": true,
+      "screens_es": "Pools de pesca, lanzamiento y avisos de botín",
+      "screens_en": "Fishing pools, cast and loot feed",
+      "desc_es": "Las pools de pesca se ven desde lejos: una columna de luz con los peces que quedan en grande y un anillo sobre el agua (también desde debajo del agua). Al pescar sale una tabla con los peces que puede dar esa pool, por rareza, con icono y cuántos llevas (también en las pools de las profundidades de Long Shade); se oculta al alejarte. El anillo donde cae el lure es verde si el lanzamiento vale y rojo si no, sin la estela. Incluye Smart Fishing Pools de Cr0nicl3D3str0y3r y Renewed Item Per Hour Tracker de LittleBigBenji y TheSymbol, con su permiso; sustituye a los dos.",
+      "desc_en": "Fishing pools you can see from far away: a light column with the fish left in big numbers and a ring on the surface (also from underwater). While you fish, a table shows the fish that pool can give, by rarity, with icon and how many you caught (Long Shade depths pools too); it hides when you walk away. The ring where the lure lands is green when the cast is valid and red when not, with no aim trail. Includes Smart Fishing Pools by Cr0nicl3D3str0y3r and Renewed Item Per Hour Tracker by LittleBigBenji & TheSymbol, with their permission; replaces both.",
+      "stats": false,
+      "file": "mods/ReVanced Fishing.tmod",
+      "sha1": "B6788820BD6B4D655A65788CE02826AE9854DA45",
+      "size": 1676658,
+      "files": [
+        "particles/vfx/particles/character_common_ability_projectile_reticle_01.pkfx",
+        "particles/vfx/particles/character_common_ability_projectile_reticle_miss_01.pkfx",
+        "particles/vfx/particles/character_fishing_water_01.pkfx",
+        "textures/thrownpath_01.dds",
+        "textures/vfx_thrownpath_miss_01.dds",
+        "ui/info.swf"
+      ],
+      "cfg": "cfgs/ReVanced Fishing.cfg",
+      "cfg_sha1": "B6540687A2C5533DEB6474CA94A102D0A7AA7D92",
+      "preview": "previews/revanced_fishing.png"
     }
   ],
   "features": [
@@ -395,6 +422,20 @@
       "desc_en": "Each delve room is numbered as you walk in, on the corner panel and on the world map. Replaces Zakros UI - Compass and Zakros UI - Map and Minimap.",
       "desc_es": "Cada sala de la delve se numera al entrar, en el panel de la esquina y en el mapa del mundo. Sustituye a Zakros UI - Compass y Zakros UI - Map and Minimap.",
       "needs": [
+        [
+          "ReVanced Delve Chunks"
+        ]
+      ]
+    },
+    {
+      "title_en": "Fishing pools and fish table",
+      "title_es": "Pools de pesca y tabla de peces",
+      "desc_en": "Pools stand out from far away with the fish left, and while you fish a table lists the fish of that pool by rarity. The compass sends your position so the table hides when you walk away from the pool.",
+      "desc_es": "Las pools se ven desde lejos con los peces que quedan, y al pescar una tabla muestra los peces de esa pool por rareza. La brújula manda tu posición para que la tabla se oculte al alejarte de la pool.",
+      "needs": [
+        [
+          "ReVanced Fishing"
+        ],
         [
           "ReVanced Delve Chunks"
         ]

@@ -23,6 +23,7 @@ UI mods for Trove, installed and updated by [ReVanced Trove Launcher](https://gi
 | ReVanced Charsheet | Character sheet and gems | All your stats at once and the coefficient the game hides; on gems, how good each roll is. Saves each character's name, PR and mastery for the launcher cards (also with two accounts open at once). |
 | ReVanced Player HUD | Player bar | Player bar with a pink/red gradient: PR, class level and next prime level. Saves your PR and class for the launcher cards. |
 | ReVanced Delve Chunks | Compass and world map | The delve's rooms and chunks (2x2 rooms, like delve-maps): each room is numbered as you walk in, on a panel in the bottom-right corner and on the world map, with your position and facing. Based on Zakros UI - Compass and Zakros UI - Map and Minimap by Zakros (Aallyn), with his permission; replaces both. |
+| ReVanced Fishing | Fishing pools, cast and loot feed | Fishing pools you can see from far away: a light column with the fish left in big numbers and a ring on the surface (also from underwater). While you fish, a table shows the fish that pool can give, by rarity, with icon and how many you caught (Long Shade depths pools too); it hides when you walk away. The ring where the lure lands is green when the cast is valid and red when not, with no aim trail. Includes Smart Fishing Pools by Cr0nicl3D3str0y3r and Renewed Item Per Hour Tracker by LittleBigBenji & TheSymbol, with their permission; replaces both. |
 
 `pack.json` lists every mod with its SHA1: the launcher downloads a mod only when it is missing or changed.
 
