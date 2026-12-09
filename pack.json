@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "mods": [
     {
       "title": "ReVanced Inventory",
@@ -14,14 +14,18 @@
       "desc_en": "Card-style inventory and chests. Sort button in chests too, a search (type in the chat) that jumps to the right tab, and right click to store items in the chest.",
       "stats": false,
       "file": "mods/ReVanced Inventory.tmod",
-      "sha1": "DD9819AAC2C8F77397A959ECBEEC284E445F7F41",
-      "size": 262286,
+      "sha1": "01E31BB2B3DB81B8F568E4694DCBC9C59AC2CD8E",
+      "size": 263623,
       "files": [
         "ui/inventory.swf"
       ],
       "cfg": "cfgs/ReVanced Inventory.cfg",
       "cfg_sha1": "D1D2B077CEB9059329E65FDF543F6BE2AD249C31",
-      "preview": "previews/revanced_inventory.png"
+      "preview": "previews/revanced_inventory.png",
+      "history": [
+        "00B462598FE7FCDCFFDA5FC55E20242DBAB7026A",
+        "DD9819AAC2C8F77397A959ECBEEC284E445F7F41"
+      ]
     },
     {
       "title": "ReVanced Chat",
@@ -35,13 +39,17 @@
       "desc_en": "Chat with emojis and tabs. With the inventory or friend list search open, what you type in the chat filters that window (or /bus text).",
       "stats": false,
       "file": "mods/ReVanced Chat.tmod",
-      "sha1": "94133929511C384C1C3032D41BC6968CECB82238",
-      "size": 8899284,
+      "sha1": "8AE3BE7BB19AB4E6CB8F243857E54EA5B81D9EC0",
+      "size": 8900412,
       "files": [
         "ui/chat.swf"
       ],
       "cfg": "cfgs/ReVanced Chat.cfg",
-      "cfg_sha1": "886F71D8E44DE1048D8325E62D9CE2EA34065A3A"
+      "cfg_sha1": "886F71D8E44DE1048D8325E62D9CE2EA34065A3A",
+      "history": [
+        "94133929511C384C1C3032D41BC6968CECB82238",
+        "F48A240BC0CF67C05D82789136539182AC730830"
+      ]
     },
     {
       "title": "ReVanced Friend List",
@@ -55,14 +63,17 @@
       "desc_en": "Friend list with favourites on top, the Join button always available, a lock per friend for party invites (normal, accept or decline) and chat search.",
       "stats": false,
       "file": "mods/ReVanced Friend List.tmod",
-      "sha1": "9504994DA6330196D64A16C0A99A671259C9EAF7",
-      "size": 81951,
+      "sha1": "25853E4B47F433E778B4BA9FF5FD305BDFB7A54C",
+      "size": 83595,
       "files": [
         "ui/friendslist.swf"
       ],
       "cfg": "cfgs/ReVanced Friend List.cfg",
       "cfg_sha1": "DDA053A7BBB8F0DAF6993840DE92DC0CEFFEED74",
-      "preview": "previews/revanced_friend_list.png"
+      "preview": "previews/revanced_friend_list.png",
+      "history": [
+        "9504994DA6330196D64A16C0A99A671259C9EAF7"
+      ]
     },
     {
       "title": "ReVanced Tooltip",
@@ -76,15 +87,18 @@
       "desc_en": "Item tooltips as a clear card: stats, ability, item icon and comparison with what you wear, in the game language. Allies show their XP.",
       "stats": false,
       "file": "mods/ReVanced Tooltip.tmod",
-      "sha1": "CD3477DFE8B42362430BD83B23AF77997A4437A1",
-      "size": 182836,
+      "sha1": "8B19A79E7244899BF1F4E49BF8C43FB19B43BBF2",
+      "size": 184621,
       "files": [
         "ui/revanced tooltip.cfg",
         "ui/tooltip.swf"
       ],
       "cfg": "cfgs/ReVanced Tooltip.cfg",
       "cfg_sha1": "766BF26C9B0DB358DF7D1BD1D2C7114B655CE0F3",
-      "preview": "previews/revanced_tooltip.png"
+      "preview": "previews/revanced_tooltip.png",
+      "history": [
+        "CD3477DFE8B42362430BD83B23AF77997A4437A1"
+      ]
     },
     {
       "title": "ReVanced Loot Collector",
@@ -98,8 +112,8 @@
       "desc_en": "“Keep new” button: items not in your collection yet are locked so Collect All leaves them.",
       "stats": false,
       "file": "mods/ReVanced Loot Collector.tmod",
-      "sha1": "E0158BF09B83891A8662FF040277E62E2F38640F",
-      "size": 204109,
+      "sha1": "D734B1DBA1E49E629BBAE7E655AACF379FD09EB6",
+      "size": 204731,
       "files": [
         "ui/lootcollector.swf",
         "ui/revanced loot collector.cfg",
@@ -107,7 +121,10 @@
       ],
       "cfg": "cfgs/ReVanced Loot Collector.cfg",
       "cfg_sha1": "C99AFF4349C1D9270A17FA355F0415CA07A4C4F9",
-      "preview": "previews/revanced_loot_collector.png"
+      "preview": "previews/revanced_loot_collector.png",
+      "history": [
+        "E0158BF09B83891A8662FF040277E62E2F38640F"
+      ]
     },
     {
       "title": "ReVanced Tiny Quest",
@@ -121,8 +138,8 @@
       "desc_en": "The quest table and the Tiny Quest panel show the XP each ally gets from a quest and whether it levels up.",
       "stats": false,
       "file": "mods/ReVanced Tiny Quest.tmod",
-      "sha1": "E4FA9BD3B0B8EBBD4777E3CAA95E811214E12EAA",
-      "size": 172578,
+      "sha1": "3D3875D6B7E4F584A519A2BE623733EEDAAEEDB0",
+      "size": 175494,
       "files": [
         "ui/revanced tiny quest.cfg",
         "ui/tinyquestofferui.swf",
@@ -130,7 +147,10 @@
       ],
       "cfg": "cfgs/ReVanced Tiny Quest.cfg",
       "cfg_sha1": "C87E186C7A88482868D8D136E9769BEDBB3B6B76",
-      "preview": "previews/revanced_tiny_quest.png"
+      "preview": "previews/revanced_tiny_quest.png",
+      "history": [
+        "E4FA9BD3B0B8EBBD4777E3CAA95E811214E12EAA"
+      ]
     },
     {
       "title": "ReVanced Auto Tome Swap",
@@ -145,8 +165,8 @@
       "desc_en": "When the equipped tome fills up, the next one is equipped by itself: legendary tomes first, your favourites in the Collections order. It also re-equips your mount, wings and ship on every new world (fixes mount mods that stay bugged).",
       "stats": false,
       "file": "mods/ReVanced Auto Tome Swap.tmod",
-      "sha1": "5982B2DD4A411D6EE0B3BD1781F57A0AAED52262",
-      "size": 1113316,
+      "sha1": "0169E13561A5CD53DE03E3D8F8C99728BD93A7A1",
+      "size": 1120496,
       "files": [
         "ui/collectionsnew.swf",
         "ui/navigationmenu.swf",
@@ -154,7 +174,12 @@
       ],
       "cfg": "cfgs/ReVanced Auto Tome Swap.cfg",
       "cfg_sha1": "C371CE9403B75BC6D39F4E2D1BFE1CC11DF460FA",
-      "preview": "previews/revanced_auto_tome_swap.png"
+      "preview": "previews/revanced_auto_tome_swap.png",
+      "history": [
+        "36373C25AB1D4BBA13173D48020B97D5CCAD9961",
+        "3BBF31610C348D144ADAC19909EBE6713D198925",
+        "5982B2DD4A411D6EE0B3BD1781F57A0AAED52262"
+      ]
     },
     {
       "title": "ReVanced Auto Accept",
@@ -176,7 +201,11 @@
       ],
       "cfg": "cfgs/ReVanced Auto Accept.cfg",
       "cfg_sha1": "A9BA248B4A2CF64BACAA5AB17D65A6E04D27040F",
-      "preview": "previews/revanced_auto_accept.png"
+      "preview": "previews/revanced_auto_accept.png",
+      "history": [
+        "0E509FD692E5EFA2E49F46311CC30BA2A2E59A7B",
+        "D992913F00FCD589F57FE0532378640CAF446C4D"
+      ]
     },
     {
       "title": "ReVanced Loot Tooltips",
@@ -213,7 +242,8 @@
       ],
       "cfg": "cfgs/ReVanced Loot Tooltips.cfg",
       "cfg_sha1": "ADC83B19E793491B1C6EA0FD8B46CD9F32E592FC",
-      "preview": "previews/revanced_loot_tooltips.png"
+      "preview": "previews/revanced_loot_tooltips.png",
+      "history": []
     },
     {
       "title": "ReVanced Hotbar",
@@ -227,8 +257,8 @@
       "desc_en": "Redesigned bottom bar: health and energy with their numbers, cooldown seconds on each slot and rarity under each item. Sends the item icon to the tooltip.",
       "stats": false,
       "file": "mods/ReVanced Hotbar.tmod",
-      "sha1": "4899DC70FD988F5315224DA78221FD8A235DA8E0",
-      "size": 78007,
+      "sha1": "28744EB31B3C28259BB6961FA01D18FDA7786784",
+      "size": 79220,
       "files": [
         "ui/armorhud.swf",
         "ui/hotbar.swf",
@@ -236,7 +266,10 @@
       ],
       "cfg": "cfgs/ReVanced Hotbar.cfg",
       "cfg_sha1": "770DD9918A3788F822CEB464C0B30DD900A850F3",
-      "preview": "previews/revanced_hotbar.png"
+      "preview": "previews/revanced_hotbar.png",
+      "history": [
+        "4899DC70FD988F5315224DA78221FD8A235DA8E0"
+      ]
     },
     {
       "title": "ReVanced Charsheet",
@@ -250,8 +283,8 @@
       "desc_en": "All your stats at once and the coefficient the game hides; on gems, how good each roll is. Saves each character's name, PR and mastery for the launcher cards (also with two accounts open at once).",
       "stats": true,
       "file": "mods/ReVanced Charsheet.tmod",
-      "sha1": "6BF993420279EE5A6FB3AC0959C1EDCB5402E2FE",
-      "size": 305274,
+      "sha1": "AECEBC8F9C6A93A4C67E5C70E4344C537B852218",
+      "size": 306677,
       "files": [
         "ui/charsheet.swf",
         "ui/gems.swf",
@@ -259,7 +292,11 @@
       ],
       "cfg": "cfgs/ReVanced Charsheet.cfg",
       "cfg_sha1": "2EFCDBC741741DC5D70890D387E8E682D2F22A3A",
-      "preview": "previews/revanced_charsheet.png"
+      "preview": "previews/revanced_charsheet.png",
+      "history": [
+        "697842EE305DEC4797DADBA0EB582547795B3BEA",
+        "6BF993420279EE5A6FB3AC0959C1EDCB5402E2FE"
+      ]
     },
     {
       "title": "ReVanced Player HUD",
@@ -273,14 +310,17 @@
       "desc_en": "Player bar with a pink/red gradient: PR, class level and next prime level. Saves your PR and class for the launcher cards.",
       "stats": true,
       "file": "mods/ReVanced Player HUD.tmod",
-      "sha1": "C854BD571A068A50DBA81D3753FE743CE81C241C",
-      "size": 456064,
+      "sha1": "9010CE9029BBADBA439398062C2E7C96F1E00C12",
+      "size": 457472,
       "files": [
         "ui/playerhud.swf"
       ],
       "cfg": "cfgs/ReVanced Player HUD.cfg",
       "cfg_sha1": "4ADE5AEA84947BD30D3D3726DEA10D58EE51326F",
-      "preview": "previews/revanced_player_hud.png"
+      "preview": "previews/revanced_player_hud.png",
+      "history": [
+        "C854BD571A068A50DBA81D3753FE743CE81C241C"
+      ]
     },
     {
       "title": "ReVanced Delve Chunks",
@@ -295,15 +335,19 @@
       "desc_en": "The delve's rooms and chunks (2x2 rooms, like delve-maps): each room is numbered as you walk in, on a panel in the bottom-right corner and on the world map, with your position and facing. Based on Zakros UI - Compass and Zakros UI - Map and Minimap by Zakros (Aallyn), with his permission; replaces both.",
       "stats": false,
       "file": "mods/ReVanced Delve Chunks.tmod",
-      "sha1": "3B6946A8A10220586994D2CF31CF5A2A65EF0633",
-      "size": 375358,
+      "sha1": "83E0B77AF7845802CA6DCE4078E63A6A4B3E4FF4",
+      "size": 376547,
       "files": [
         "ui/compass.swf",
         "ui/map.swf"
       ],
       "cfg": "cfgs/ReVanced Delve Chunks.cfg",
       "cfg_sha1": "D9D2FDAC11913137E015E3095751D79477D7BD8C",
-      "preview": "previews/revanced_delve_chunks.png"
+      "preview": "previews/revanced_delve_chunks.png",
+      "history": [
+        "02BFE815BA37E48CA410EA97256917A5F7AFB6F6",
+        "3B6946A8A10220586994D2CF31CF5A2A65EF0633"
+      ]
     },
     {
       "title": "ReVanced Fishing",
@@ -318,8 +362,8 @@
       "desc_en": "Fishing pools you can see from far away: a light column with the fish left in big numbers and a ring on the surface (also from underwater). While you fish, a table shows the fish that pool can give, by rarity, with icon and how many you caught (Long Shade depths pools too); it hides when you walk away. The ring where the lure lands is green when the cast is valid and red when not, with no aim trail. Includes Smart Fishing Pools by Cr0nicl3D3str0y3r and Renewed Item Per Hour Tracker by LittleBigBenji & TheSymbol, with their permission; replaces both.",
       "stats": false,
       "file": "mods/ReVanced Fishing.tmod",
-      "sha1": "B6788820BD6B4D655A65788CE02826AE9854DA45",
-      "size": 1676658,
+      "sha1": "6821A24FB1F666C7FE47FD247BECA179C0802AF5",
+      "size": 1678706,
       "files": [
         "particles/vfx/particles/character_common_ability_projectile_reticle_01.pkfx",
         "particles/vfx/particles/character_common_ability_projectile_reticle_miss_01.pkfx",
@@ -330,7 +374,31 @@
       ],
       "cfg": "cfgs/ReVanced Fishing.cfg",
       "cfg_sha1": "B6540687A2C5533DEB6474CA94A102D0A7AA7D92",
-      "preview": "previews/revanced_fishing.png"
+      "preview": "previews/revanced_fishing.png",
+      "history": [
+        "B6788820BD6B4D655A65788CE02826AE9854DA45"
+      ]
+    },
+    {
+      "title": "Zakros UI - Settings Manager",
+      "old": [],
+      "public": true,
+      "screens_es": "Ajustes de mods (en Mundos favoritos)",
+      "screens_en": "Mod settings (in Liked Worlds)",
+      "desc_es": "El gestor de ajustes de Zakros UI (de Aallyn), ampliado: todos los mods ReVanced se configuran aquí, en su propia familia \"ReVanced Trove\" de la barra lateral. Ventana más grande, lista de tomos con lo que da cada uno y selector del tomo normal para Auto Tome Swap. Se abre desde Mundos favoritos. Sustituye al Settings Manager original.",
+      "desc_en": "The Zakros UI settings manager (by Aallyn), extended: every ReVanced mod is set up here, in its own \"ReVanced Trove\" family in the sidebar. Bigger window, a tome list with what each tome gives and a normal-tome picker for Auto Tome Swap. Opens from Liked Worlds. Replaces the original Settings Manager.",
+      "stats": false,
+      "file": "mods/Zakros UI - Settings Manager.tmod",
+      "sha1": "55FF1B755D52DEA26F894F2315424AD869F05E0B",
+      "size": 287895,
+      "files": [
+        "ui/likedworlds.swf",
+        "ui/zakros ui - settings manager.cfg"
+      ],
+      "cfg": "cfgs/Zakros UI - Settings Manager.cfg",
+      "cfg_sha1": "29508E7A366D176D252A5B95036C9E78D517EEF2",
+      "preview": "previews/zakros_ui_settings_manager.png",
+      "history": []
     }
   ],
   "features": [
