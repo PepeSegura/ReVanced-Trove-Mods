@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "mods": [
     {
       "title": "ReVanced Inventory",
@@ -14,8 +14,8 @@
       "desc_en": "Card-style inventory and chests. Sort button in chests too, a search (type in the chat) that jumps to the right tab, and right click to store items in the chest.",
       "stats": false,
       "file": "mods/ReVanced Inventory.tmod",
-      "sha1": "01E31BB2B3DB81B8F568E4694DCBC9C59AC2CD8E",
-      "size": 263623,
+      "sha1": "9F4335D5DFC6391DE3E915B4D05225E22A72337A",
+      "size": 263927,
       "files": [
         "ui/inventory.swf"
       ],
@@ -24,6 +24,7 @@
       "preview": "previews/revanced_inventory.png",
       "history": [
         "00B462598FE7FCDCFFDA5FC55E20242DBAB7026A",
+        "01E31BB2B3DB81B8F568E4694DCBC9C59AC2CD8E",
         "DD9819AAC2C8F77397A959ECBEEC284E445F7F41"
       ]
     },
